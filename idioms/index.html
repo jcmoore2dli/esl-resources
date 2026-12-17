@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idioms in Context | ESL Classroom Resources</title>
+<meta name="description" content="Free English idiom sets for ESL classes, grouped by topic. Each set has context and meaning slides, an interactive gap-fill paragraph for the whole class, a vocabulary table and printable PDFs.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+<style>
+:root{--ink:#14213D;--paper:#FBFAF5;--panel:#F0ECE1;--line:#C9CCD6;--muted:#4A5568;--accent:#B3262B;--gold:#E3B23C;
+--display:'Oswald','Arial Narrow','Trebuchet MS',sans-serif;--body:'Public Sans',system-ui,'Segoe UI',Arial,sans-serif;color-scheme:light}
+html{font-size:clamp(16px,.5vw + 11px,22px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.5}
+*{box-sizing:border-box}
+h1,h2,p{margin:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1500px;margin:0 auto;padding:0 clamp(16px,3vw,48px)}
+.top{border-bottom:4px solid var(--ink);padding:1.4rem 0 1.2rem}
+.kicker{text-decoration:none;display:inline-flex;align-items:center;min-height:2.2rem;font-family:var(--display);font-weight:600;letter-spacing:.14em;font-size:.8rem;color:var(--accent)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2rem,3.4vw,3.4rem);line-height:1.05;text-transform:uppercase;letter-spacing:.02em;margin:.2rem 0 .5rem}
+.lede{max-width:62ch;color:var(--muted)}
+.bar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.6rem 1.5rem;padding:1.4rem 0 .9rem}
+h2{font-family:var(--display);font-weight:700;font-size:1.6rem;text-transform:uppercase;letter-spacing:.04em}
+.filter{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:0;padding:0;border:0}
+.filter legend{float:left;margin-right:.4rem;font-weight:600;font-size:.9rem;color:var(--muted)}
+.filter button{font:inherit;font-weight:600;min-height:2.6rem;min-width:3.4rem;padding:.2rem .9rem;border:2px solid var(--ink);border-radius:2rem;background:var(--paper);color:var(--ink);cursor:pointer}
+.filter button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.count{font-size:.9rem;color:var(--muted);width:100%}
+.grid{list-style:none;margin:0 0 2.5rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1rem}
+.set a{display:flex;flex-direction:column;gap:.35rem;height:100%;padding:1rem 1.1rem 1.1rem;border:2px solid var(--ink);border-radius:.5rem;background:var(--paper);color:inherit;text-decoration:none;border-top-width:6px}
+.set a:hover{background:var(--panel)}
+.name{font-family:var(--display);font-weight:700;font-size:1.35rem;text-transform:uppercase;letter-spacing:.02em;line-height:1.15}
+.sub{color:var(--muted);font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.15rem;font-size:.78rem;font-weight:600}
+.meta span{border:1.5px solid var(--line);border-radius:2rem;padding:.05rem .7rem}
+.eg{margin-top:auto;padding-top:.4rem;font-size:.85rem;font-style:italic;color:var(--accent)}
+.note{font-size:.85rem;color:var(--muted);padding-bottom:2rem}
+.set[hidden]{display:none}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="kicker" href="../index.html">← ESL CLASSROOM RESOURCES</a>
+<h1>Idioms in Context</h1>
+<p class="lede">Idiom sets grouped by topic. Each set has slides to guess meaning from context, a paragraph the class completes together on the board, a vocabulary table and three printable PDFs.</p>
+</div>
+</header>
+<main class="wrap">
+<div class="bar">
+<h2>Sets</h2>
+<fieldset class="filter" id="filter">
+<legend>Level:</legend>
+<button type="button" data-level="all" aria-pressed="true">All</button>
+<button type="button" data-level="B1" aria-pressed="false">B1</button>
+<button type="button" data-level="B2" aria-pressed="false">B2</button>
+<button type="button" data-level="C1" aria-pressed="false">C1</button>
+</fieldset>
+<p class="count" id="count" role="status" aria-live="polite">20 sets</p>
+</div>
+<ul class="grid" id="grid">
+<li class="set" data-levels="B2 C1"><a href="baseball/index.html"><span class="name">For the Baseball Fan</span><span class="sub">Eight expressions that left the ballpark and joined everyday English</span><span class="meta"><span>8 expressions</span><span>CEFR B2 to C1</span></span><span class="eg">out of left field · to throw someone a curveball · to touch base</span></a></li>
+<li class="set" data-levels="B1 B2"><a href="broke/index.html"><span class="name">For the Broke</span><span class="sub">Eight expressions for people who are short of money</span><span class="meta"><span>8 expressions</span><span>CEFR B1 to B2</span></span><span class="eg">to be broke · to cost an arm and a leg · a rip-off</span></a></li>
+<li class="set" data-levels="B2 C1"><a href="card-player/index.html"><span class="name">For the Card Player</span><span class="sub">Eight expressions from the card table</span><span class="meta"><span>8 expressions</span><span>CEFR B2 to C1</span></span><span class="eg">a poker face · to call someone’s bluff · an ace up one’s sleeve</span></a></li>
+<li class="set" data-levels="B1 B2"><a href="commuter/index.html"><span class="name">For the Commuter</span><span class="sub">Eight expressions from the road</span><span class="meta"><span>8 expressions</span><span>CEFR B1 to B2</span></span><span class="eg">bumper to bumper · to tailgate · to hit the road</span></a></li>
+<li class="set" data-levels="B2 C1"><a href="competitor/index.html"><span class="name">For the Competitor</span><span class="sub">Eight expressions from boxing, racing, tennis and football</span><span class="meta"><span>8 expressions</span><span>CEFR B2 to C1</span></span><span class="eg">to drop the ball · the ball is in someone’s court · to throw in the towel</span></a></li>
+<li class="set" data-levels="B2"><a href="cook/index.html"><span class="name">For the Cook</span><span class="sub">Eight expressions from the kitchen</span><span class="meta"><span>8 expressions</span><span>CEFR B2</span></span><span class="eg">on the back burner · half-baked · in hot water</span></a></li>
+<li class="set" data-levels="B2"><a href="farmer/index.html"><span class="name">For the Farmer</span><span class="sub">Eight expressions from the farm</span><span class="meta"><span>8 expressions</span><span>CEFR B2</span></span><span class="eg">to put all one’s eggs in one basket · a cash cow · the black sheep</span></a></li>
+<li class="set" data-levels="B1 B2"><a href="fed-up/index.html"><span class="name">For the Fed Up</span><span class="sub">Eight expressions for annoyance and anger</span><span class="meta"><span>8 expressions</span><span>CEFR B1 to B2</span></span><span class="eg">to get on someone’s nerves · the last straw · to cool off</span></a></li>
+<li class="set" data-levels="B1 B2"><a href="hungry/index.html"><span class="name">For the Hungry</span><span class="sub">Eight expressions about food and eating</span><span class="meta"><span>8 expressions</span><span>CEFR B1 to B2</span></span><span class="eg">to be starving · to grab a bite · to pig out (on)</span></a></li>
+<li class="set" data-levels="C1"><a href="hunter/index.html"><span class="name">For the Hunter</span><span class="sub">Eight expressions from the hunt</span><span class="meta"><span>8 expressions</span><span>CEFR C1</span></span><span class="eg">to bark up the wrong tree · a wild goose chase · a sitting duck</span></a></li>
+<li class="set" data-levels="B1 B2"><a href="lovestruck/index.html"><span class="name">For the Lovestruck</span><span class="sub">Eight expressions for dating and romance</span><span class="meta"><span>8 expressions</span><span>CEFR B1 to B2</span></span><span class="eg">to hit it off · to have a crush on · to tie the knot</span></a></li>
+<li class="set" data-levels="B2 C1"><a href="musician/index.html"><span class="name">For the Musician</span><span class="sub">Eight expressions from the stage and the orchestra</span><span class="meta"><span>8 expressions</span><span>CEFR B2 to C1</span></span><span class="eg">to play it by ear · to face the music · to change one’s tune</span></a></li>
+<li class="set" data-levels="B2 C1"><a href="overworked/index.html"><span class="name">For the Overworked</span><span class="sub">Six expressions for people with too much work and too little money</span><span class="meta"><span>6 expressions</span><span>CEFR B2 to C1</span></span><span class="eg">to be burning the candle at both ends · to make ends meet · to be wired</span></a></li>
+<li class="set" data-levels="C1"><a href="racing-fan/index.html"><span class="name">For the Racing Fan</span><span class="sub">Eight expressions from the horse track</span><span class="meta"><span>8 expressions</span><span>CEFR C1</span></span><span class="eg">a dark horse · a long shot · across the board</span></a></li>
+<li class="set" data-levels="B1 B2"><a href="sick/index.html"><span class="name">For the Sick</span><span class="sub">Eight expressions for feeling ill and getting better</span><span class="meta"><span>8 expressions</span><span>CEFR B1 to B2</span></span><span class="eg">to be under the weather · to come down with · to be going around</span></a></li>
+<li class="set" data-levels="B1 B2"><a href="sleep-deprived/index.html"><span class="name">For the Sleep Deprived</span><span class="sub">Ten expressions for people who need more sleep</span><span class="meta"><span>10 expressions</span><span>CEFR B1 to B2</span></span><span class="eg">to be wiped out · to be running on empty · to be zoning out</span></a></li>
+<li class="set" data-levels="B2 C1"><a href="tailor/index.html"><span class="name">For the Tailor</span><span class="sub">Eight expressions from the clothes we wear</span><span class="meta"><span>8 expressions</span><span>CEFR B2 to C1</span></span><span class="eg">off the cuff · hot under the collar · at the drop of a hat</span></a></li>
+<li class="set" data-levels="B1 B2"><a href="test-taker/index.html"><span class="name">For the Test Taker</span><span class="sub">Eight expressions for studying and exams</span><span class="meta"><span>8 expressions</span><span>CEFR B1 to B2</span></span><span class="eg">to ace (a test) · to hit the books · to draw a blank</span></a></li>
+<li class="set" data-levels="B2 C1"><a href="troops/index.html"><span class="name">For the Troops</span><span class="sub">Eight expressions that left the military and joined civilian English</span><span class="meta"><span>8 expressions</span><span>CEFR B2 to C1</span></span><span class="eg">a loose cannon · to bite the bullet · the rank and file</span></a></li>
+<li class="set" data-levels="B2"><a href="weather-watcher/index.html"><span class="name">For the Weather Watcher</span><span class="sub">Eight expressions from rain, wind, snow and storm</span><span class="meta"><span>8 expressions</span><span>CEFR B2</span></span><span class="eg">to take a rain check · to break the ice · to steal someone’s thunder</span></a></li>
+</ul>
+<p class="note">CEFR levels are estimates. A set marked “B1 to B2” shows under both B1 and B2.</p>
+</main>
+<script>
+(function () {
+  var buttons = document.querySelectorAll('#filter button');
+  var sets = document.querySelectorAll('#grid .set');
+  var count = document.getElementById('count');
+  function show(level) {
+    var n = 0;
+    sets.forEach(function (s) {
+      var on = level === 'all' || s.getAttribute('data-levels').split(' ').indexOf(level) >= 0;
+      s.hidden = !on;
+      if (on) n++;
+    });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-level') === level)); });
+    count.textContent = n + (n === 1 ? ' set' : ' sets') + (level === 'all' ? '' : ' at ' + level);
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-level')); }); });
+})();
+</script>
+</body>
+</html>
